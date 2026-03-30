@@ -1,0 +1,9 @@
+Forman.png
+	size: 400, 688
+	filter: Linear, Linear
+juese_tou
+	bounds: 2, 181, 393, 505
+	offsets: 3, 8, 397, 518
+tx/lanlong/lanlong_15
+	bounds: 2, 2, 288, 177
+	offsets: 2, 4, 347, 184
